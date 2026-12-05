@@ -1,12 +1,39 @@
 [
     {
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Sat, 05 Dec 2026 14:31:00 +0000",
+        "importance": 5,
+        "summary": "Here\u2019s what happened in crypto today",
+        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Binance announces post-quantum upgrade for blockchain security",
+        "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Sat, 05 Dec 2026 14:23:00 +0000",
+        "importance": 5,
+        "summary": "Binance announces post-quantum upgrade for blockchain security",
+        "briefing": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+        "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Sat, 05 Dec 2026 10:23:00 +0000",
+        "importance": 5,
+        "summary": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+        "briefing": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
+    },
+    {
         "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
         "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Sat, 05 Dec 2026 07:46:00 +0000",
         "importance": 5,
         "summary": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
         "briefing": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
@@ -15,16 +42,7 @@
         "importance": 5,
         "summary": "Why Metaplanet might sell Bitcoin to buy back its stock",
         "briefing": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Fri, 04 Dec 2026 22:28:34 +0000",
-        "importance": 5,
-        "summary": "Here\u2019s what happened in crypto today",
-        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
@@ -33,7 +51,7 @@
         "importance": 5,
         "summary": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
         "briefing": "The US Treasury\u2019s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
@@ -42,7 +60,7 @@
         "importance": 5,
         "summary": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
         "briefing": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
@@ -51,25 +69,43 @@
         "importance": 5,
         "summary": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
         "briefing": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation\u2019s Nick Ducoff.",
-        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-        "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Fri, 04 Dec 2026 20:15:03 +0000",
+        "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+        "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+        "time": "Sat, 05 Dec 2026 17:56:00 +0000",
         "importance": 5,
-        "summary": "Bitcoin exchange inflows reach highest level since FTX collapse",
-        "briefing": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
+        "summary": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+        "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+        "time": "Sat, 05 Dec 2026 16:10:48 +0000",
+        "importance": 5,
+        "summary": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+        "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+        "time": "Sat, 05 Dec 2026 14:28:51 +0000",
+        "importance": 5,
+        "summary": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+        "briefing": "",
         "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Token Terminal to acquire Artemis\u2019 crypto data business",
-        "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Fri, 04 Dec 2026 19:52:10 +0000",
+        "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+        "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+        "time": "Sat, 05 Dec 2026 13:00:00 +0000",
         "importance": 5,
-        "summary": "Token Terminal to acquire Artemis\u2019 crypto data business",
-        "briefing": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+        "summary": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
@@ -78,7 +114,7 @@
         "importance": 5,
         "summary": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
@@ -87,7 +123,7 @@
         "importance": 5,
         "summary": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
@@ -96,7 +132,7 @@
         "importance": 5,
         "summary": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
@@ -105,43 +141,34 @@
         "importance": 5,
         "summary": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-        "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-        "time": "Fri, 04 Dec 2026 23:51:40 +0000",
-        "importance": 5,
-        "summary": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-        "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-        "time": "Fri, 04 Dec 2026 23:08:22 +0000",
-        "importance": 5,
-        "summary": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-        "briefing": "",
         "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan",
-        "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-        "time": "Fri, 04 Dec 2026 20:22:40 +0000",
+        "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+        "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+        "time": "Sat, 05 Dec 2026 17:01:02 +0000",
         "importance": 5,
-        "summary": "Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan",
-        "briefing": "",
+        "summary": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+        "briefing": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
         "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-        "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-        "time": "Fri, 04 Dec 2026 17:11:04 +0000",
+        "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+        "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+        "time": "Sat, 05 Dec 2026 16:01:02 +0000",
         "importance": 5,
-        "summary": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+        "summary": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+        "briefing": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+        "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+        "time": "Sat, 05 Dec 2026 14:01:04 +0000",
+        "importance": 5,
+        "summary": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+        "briefing": "Developers are fast-tracking post-quantum upgrades after this week's warnings\u2014but some smaller networks already offer protection.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -150,33 +177,6 @@
         "importance": 5,
         "summary": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
         "briefing": "The Bitcoin index specified in Trump Media\u2019s loan agreement fell below an independently estimated liquidation range.",
-        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-        "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-        "time": "Fri, 04 Dec 2026 21:05:03 +0000",
-        "importance": 5,
-        "summary": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-        "briefing": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Cathie Wood\u2019s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-        "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-        "time": "Fri, 04 Dec 2026 20:06:06 +0000",
-        "importance": 5,
-        "summary": "Cathie Wood\u2019s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-        "briefing": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-        "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-        "time": "Fri, 04 Dec 2026 18:44:59 +0000",
-        "importance": 5,
-        "summary": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-        "briefing": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
     }
 ]
