@@ -1,12 +1,39 @@
 [
     {
+        "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+        "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Mon, 07 Dec 2026 08:40:22 +0000",
+        "importance": 5,
+        "summary": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+        "briefing": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "BN254 explained: What Ethereum\u2019s warning means for crypto",
+        "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Mon, 07 Dec 2026 06:00:11 +0000",
+        "importance": 5,
+        "summary": "BN254 explained: What Ethereum\u2019s warning means for crypto",
+        "briefing": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+        "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Mon, 07 Dec 2026 00:57:00 +0000",
+        "importance": 5,
+        "summary": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+        "briefing": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
+        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
+    },
+    {
         "title": "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
         "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Sun, 06 Dec 2026 23:49:31 +0000",
         "importance": 5,
         "summary": "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
         "briefing": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation\u2019s latest security warning.",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest",
@@ -24,7 +51,7 @@
         "importance": 5,
         "summary": "Here\u2019s what happened in crypto today",
         "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Payward wins conditional OCC approval for US national trust bank",
@@ -33,7 +60,7 @@
         "importance": 5,
         "summary": "Payward wins conditional OCC approval for US national trust bank",
         "briefing": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "France\u2019s DeFi liability proposal could leave platforms paying",
@@ -42,34 +69,52 @@
         "importance": 5,
         "summary": "France\u2019s DeFi liability proposal could leave platforms paying",
         "briefing": "France\u2019s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-        "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Sun, 06 Dec 2026 10:40:00 +0000",
+        "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+        "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+        "time": "Mon, 07 Dec 2026 05:27:16 +0000",
         "importance": 5,
-        "summary": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-        "briefing": "Regulations went into effect last December to address concerns about children\u2019s health.",
+        "summary": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA\u2019s crypto asset register",
+        "link": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
+        "time": "Mon, 07 Dec 2026 05:15:43 +0000",
+        "importance": 5,
+        "summary": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA\u2019s crypto asset register",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "XRP Ledger tests quantum-safe security without restarting its network",
+        "link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+        "time": "Mon, 07 Dec 2026 05:02:08 +0000",
+        "importance": 5,
+        "summary": "XRP Ledger tests quantum-safe security without restarting its network",
+        "briefing": "",
         "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-        "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Sun, 06 Dec 2026 07:40:00 +0000",
+        "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+        "link": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+        "time": "Mon, 07 Dec 2026 04:54:08 +0000",
         "importance": 5,
-        "summary": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-        "briefing": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+        "summary": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Binance announces post-quantum upgrade for blockchain security",
-        "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Sat, 05 Dec 2026 14:23:00 +0000",
+        "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+        "link": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+        "time": "Mon, 07 Dec 2026 04:39:32 +0000",
         "importance": 5,
-        "summary": "Binance announces post-quantum upgrade for blockchain security",
-        "briefing": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+        "summary": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
@@ -87,7 +132,7 @@
         "importance": 5,
         "summary": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
@@ -96,52 +141,7 @@
         "importance": 5,
         "summary": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-        "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-        "time": "Sat, 05 Dec 2026 16:10:48 +0000",
-        "importance": 5,
-        "summary": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-        "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-        "time": "Sat, 05 Dec 2026 14:28:51 +0000",
-        "importance": 5,
-        "summary": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-        "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-        "time": "Sat, 05 Dec 2026 13:00:00 +0000",
-        "importance": 5,
-        "summary": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-        "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-        "time": "Sat, 05 Dec 2026 09:00:00 +0000",
-        "importance": 5,
-        "summary": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-        "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-        "time": "Sat, 05 Dec 2026 02:11:09 +0000",
-        "importance": 5,
-        "summary": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today\u2014With a Laptop",
@@ -150,7 +150,7 @@
         "importance": 5,
         "summary": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today\u2014With a Laptop",
         "briefing": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
-        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
@@ -168,7 +168,7 @@
         "importance": 5,
         "summary": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
         "briefing": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
-        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
@@ -177,6 +177,6 @@
         "importance": 5,
         "summary": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
         "briefing": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
-        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
     }
 ]
