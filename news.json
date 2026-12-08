@@ -1,182 +1,146 @@
 [
     {
-        "title": "Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump",
-        "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 08 Dec 2026 08:31:57 +0000",
+        "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+        "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Tue, 08 Dec 2026 21:19:13 +0000",
         "importance": 5,
-        "summary": "Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump",
-        "briefing": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity\u2019s fund outweighed $120 million in withdrawals from BlackRock\u2019s IBIT.",
-        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
+        "summary": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+        "briefing": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin\u2019s downturn squeezes the industry.",
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-        "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 08 Dec 2026 07:43:49 +0000",
+        "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+        "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Tue, 08 Dec 2026 19:36:24 +0000",
         "importance": 5,
-        "summary": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-        "briefing": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
-        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 08 Dec 2026 06:00:00 +0000",
-        "importance": 5,
-        "summary": "Here\u2019s what happened in crypto today",
-        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-        "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 08 Dec 2026 05:57:10 +0000",
-        "importance": 5,
-        "summary": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-        "briefing": "BlackRock\u2019s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin\u2019s cryptography",
-        "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 08 Dec 2026 04:57:35 +0000",
-        "importance": 5,
-        "summary": "Bitcoin devs pitch high-level design for upgrading Bitcoin\u2019s cryptography",
-        "briefing": "The proposal would introduce two new signature schemes and introduce a \u201ctripwire\u201d that disables one of them should its related elliptic curve also be broken.",
-        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-        "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 08 Dec 2026 03:22:43 +0000",
-        "importance": 5,
-        "summary": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-        "briefing": "Founding members of the \u201cPost-Quantum Readiness Group\u201d will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
-        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
-        "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 08 Dec 2026 00:57:41 +0000",
-        "importance": 5,
-        "summary": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
-        "briefing": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin treasury firms split on strategy amid market downturn",
-        "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Mon, 07 Dec 2026 22:18:21 +0000",
-        "importance": 5,
-        "summary": "Bitcoin treasury firms split on strategy amid market downturn",
-        "briefing": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-        "link": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
-        "time": "Tue, 08 Dec 2026 05:29:43 +0000",
-        "importance": 5,
-        "summary": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-        "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
-        "time": "Tue, 08 Dec 2026 05:21:11 +0000",
-        "importance": 5,
-        "summary": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-        "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
-        "time": "Tue, 08 Dec 2026 04:02:52 +0000",
-        "importance": 5,
-        "summary": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-        "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-        "time": "Tue, 08 Dec 2026 01:27:08 +0000",
-        "importance": 5,
-        "summary": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-        "briefing": "",
+        "summary": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+        "briefing": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether\u2019s gold-backed token in strategies supporting USDe.",
         "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-        "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-        "time": "Mon, 07 Dec 2026 23:21:40 +0000",
+        "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+        "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Tue, 08 Dec 2026 18:14:25 +0000",
         "importance": 5,
-        "summary": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+        "summary": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+        "briefing": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
+        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates",
+        "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Tue, 08 Dec 2026 17:01:59 +0000",
+        "importance": 5,
+        "summary": "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates",
+        "briefing": "Thin crypto liquidity could amplify volatility as traders await the Fed\u2019s rate decision and guidance, Talos warned.",
+        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+        "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Tue, 08 Dec 2026 16:18:59 +0000",
+        "importance": 5,
+        "summary": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+        "briefing": "The US SEC\u2019s proposed rules could make it easier for traditional financial firms to offer crypto services.",
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+        "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Tue, 08 Dec 2026 15:43:28 +0000",
+        "importance": 5,
+        "summary": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+        "briefing": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+        "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Tue, 08 Dec 2026 15:29:27 +0000",
+        "importance": 5,
+        "summary": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+        "briefing": "Blockchain security firm Immunefi confirmed 37 critical security flaws in November, up from six a year earlier, with 19 putting user funds directly at risk.",
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+        "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Tue, 08 Dec 2026 14:20:01 +0000",
+        "importance": 5,
+        "summary": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+        "briefing": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.",
+        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Crypto\u2019s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+        "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
+        "time": "Tue, 08 Dec 2026 18:29:00 +0000",
+        "importance": 5,
+        "summary": "Crypto\u2019s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+        "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+        "time": "Tue, 08 Dec 2026 17:07:13 +0000",
+        "importance": 5,
+        "summary": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
         "briefing": "",
         "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-        "link": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-        "time": "Mon, 07 Dec 2026 19:09:10 +0000",
+        "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+        "link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+        "time": "Tue, 08 Dec 2026 16:30:22 +0000",
         "importance": 5,
-        "summary": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+        "summary": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-        "link": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-        "time": "Mon, 07 Dec 2026 18:54:56 +0000",
+        "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+        "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+        "time": "Tue, 08 Dec 2026 15:52:56 +0000",
         "importance": 5,
-        "summary": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
+        "summary": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-        "link": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
-        "time": "Mon, 07 Dec 2026 18:23:11 +0000",
-        "importance": 5,
-        "summary": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-        "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-        "time": "Mon, 07 Dec 2026 22:31:03 +0000",
-        "importance": 5,
-        "summary": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-        "briefing": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Your Hisense TV Is Spying on What You Watch\u2014And the Privacy Setting Is a Decoy",
-        "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-        "time": "Mon, 07 Dec 2026 21:36:04 +0000",
-        "importance": 5,
-        "summary": "Your Hisense TV Is Spying on What You Watch\u2014And the Privacy Setting Is a Decoy",
-        "briefing": "A researcher found Hisense's smart TVs quietly send a \"fingerprint\" of whatever's on screen\u2014including your PS5 games and streaming\u2014to an ad firm, and the usual privacy toggle doesn't turn it off.",
         "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-        "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-        "time": "Mon, 07 Dec 2026 20:33:41 +0000",
+        "title": "Beyond bitcoin: How Wall Street\u2019s biggest firms are shaping their crypto plans for 2027",
+        "link": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
+        "time": "Tue, 08 Dec 2026 15:30:25 +0000",
         "importance": 5,
-        "summary": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-        "briefing": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
+        "summary": "Beyond bitcoin: How Wall Street\u2019s biggest firms are shaping their crypto plans for 2027",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-        "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-        "time": "Mon, 07 Dec 2026 19:33:43 +0000",
+        "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
+        "link": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+        "time": "Tue, 08 Dec 2026 14:21:33 +0000",
         "importance": 5,
-        "summary": "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-        "briefing": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+        "summary": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+        "link": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+        "time": "Tue, 08 Dec 2026 13:56:53 +0000",
+        "importance": 5,
+        "summary": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+        "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+        "time": "Tue, 08 Dec 2026 13:15:42 +0000",
+        "importance": 5,
+        "summary": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
     }
 ]
