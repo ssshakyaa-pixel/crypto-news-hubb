@@ -1,75 +1,138 @@
 [
     {
-        "title": "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
-        "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 16 Dec 2026 01:55:33 +0000",
-        "importance": 5,
-        "summary": "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
-        "briefing": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
-    },
-    {
         "title": "Here\u2019s what happened in crypto today",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 15 Dec 2026 22:31:49 +0000",
+        "time": "Wed, 16 Dec 2026 13:44:09 +0000",
         "importance": 5,
         "summary": "Here\u2019s what happened in crypto today",
         "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+        "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 16 Dec 2026 13:15:00 +0000",
+        "importance": 5,
+        "summary": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+        "briefing": "Ethereum\u2019s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+        "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 16 Dec 2026 13:05:34 +0000",
+        "importance": 5,
+        "summary": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+        "briefing": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
         "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-        "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 15 Dec 2026 22:02:20 +0000",
+        "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+        "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 16 Dec 2026 10:26:07 +0000",
         "importance": 5,
-        "summary": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-        "briefing": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
+        "summary": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+        "briefing": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-        "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 15 Dec 2026 21:47:40 +0000",
+        "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+        "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 16 Dec 2026 10:05:34 +0000",
         "importance": 5,
-        "summary": "WisdomTree secures SEC relief for tokenized ETF shares",
-        "briefing": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+        "summary": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+        "briefing": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-        "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 15 Dec 2026 21:10:26 +0000",
+        "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+        "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 16 Dec 2026 08:43:09 +0000",
         "importance": 5,
-        "summary": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-        "briefing": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
+        "summary": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+        "briefing": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+        "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 16 Dec 2026 08:07:29 +0000",
+        "importance": 5,
+        "summary": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+        "briefing": "The foundation urged node operators to install Zebra 8.0.0 before Thursday\u2019s NU8 upgrade, which will also halt new deposits into Sapling.",
         "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Bank of England lays out final terms for sterling stablecoins",
-        "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 15 Dec 2026 20:44:48 +0000",
+        "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+        "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 16 Dec 2026 04:32:00 +0000",
         "importance": 5,
-        "summary": "Bank of England lays out final terms for sterling stablecoins",
-        "briefing": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+        "summary": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+        "briefing": "The crypto industry\u2019s push toward quantum resistance could also be shaped by what Relm\u2019s CEO calls the \u201cinvisible hand of progress\u201d \u2014 the availability of insurance coverage.",
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-        "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 15 Dec 2026 19:10:43 +0000",
+        "title": "Bitcoin's obituaries are back, and that's a good thing",
+        "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
+        "time": "Wed, 16 Dec 2026 14:00:00 +0000",
         "importance": 5,
-        "summary": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-        "briefing": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether\u2019s price.",
+        "summary": "Bitcoin's obituaries are back, and that's a good thing",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+        "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
+        "time": "Wed, 16 Dec 2026 13:13:29 +0000",
+        "importance": 5,
+        "summary": "Turkey makes first known arrests over promotion of crypto prediction markets",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+        "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+        "time": "Wed, 16 Dec 2026 13:00:00 +0000",
+        "importance": 5,
+        "summary": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+        "link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+        "time": "Wed, 16 Dec 2026 12:21:44 +0000",
+        "importance": 5,
+        "summary": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Live updates: Bitcoin set to re-test lows as stocks and dollar surge",
+        "link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
+        "time": "Wed, 16 Dec 2026 12:01:03 +0000",
+        "importance": 5,
+        "summary": "Live updates: Bitcoin set to re-test lows as stocks and dollar surge",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+        "link": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
+        "time": "Wed, 16 Dec 2026 11:05:11 +0000",
+        "importance": 5,
+        "summary": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+        "briefing": "",
         "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-        "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 15 Dec 2026 18:19:39 +0000",
+        "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+        "link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
+        "time": "Wed, 16 Dec 2026 10:45:46 +0000",
         "importance": 5,
-        "summary": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-        "briefing": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi\u2019s competitive advantages as a bank.",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+        "summary": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
@@ -78,70 +141,16 @@
         "importance": 5,
         "summary": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-        "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-        "time": "Tue, 15 Dec 2026 21:19:08 +0000",
+        "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+        "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+        "time": "Wed, 16 Dec 2026 13:01:02 +0000",
         "importance": 5,
-        "summary": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-        "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-        "time": "Tue, 15 Dec 2026 17:43:48 +0000",
-        "importance": 5,
-        "summary": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-        "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
-        "time": "Tue, 15 Dec 2026 17:35:46 +0000",
-        "importance": 5,
-        "summary": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-        "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-        "time": "Tue, 15 Dec 2026 17:03:53 +0000",
-        "importance": 5,
-        "summary": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
-        "link": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
-        "time": "Tue, 15 Dec 2026 14:55:50 +0000",
-        "importance": 5,
-        "summary": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Treasury's financial surveillance dragnet just hit a wall",
-        "link": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
-        "time": "Tue, 15 Dec 2026 14:00:00 +0000",
-        "importance": 5,
-        "summary": "Treasury's financial surveillance dragnet just hit a wall",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
-        "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
-        "time": "Tue, 15 Dec 2026 13:03:45 +0000",
-        "importance": 5,
-        "summary": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+        "summary": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+        "briefing": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds\u2014spanning Treasuries, gold and international equities\u2014letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
@@ -150,7 +159,7 @@
         "importance": 5,
         "summary": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
         "briefing": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
-        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
@@ -159,7 +168,7 @@
         "importance": 5,
         "summary": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
         "briefing": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
@@ -168,15 +177,6 @@
         "importance": 5,
         "summary": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
         "briefing": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
-        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-        "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-        "time": "Tue, 15 Dec 2026 19:16:03 +0000",
-        "importance": 5,
-        "summary": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-        "briefing": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
     }
 ]
