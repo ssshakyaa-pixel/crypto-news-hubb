@@ -1,12 +1,48 @@
 [
     {
+        "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+        "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Thu, 17 Dec 2026 09:26:02 +0000",
+        "importance": 5,
+        "summary": "Zcash activates quantum-resistant payments in latest network upgrade",
+        "briefing": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+        "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Thu, 17 Dec 2026 08:17:35 +0000",
+        "importance": 5,
+        "summary": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+        "briefing": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in \u201cextreme fear\u201d ahead of the ECB\u2019s rate decision.",
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Thu, 17 Dec 2026 06:00:00 +0000",
+        "importance": 5,
+        "summary": "Here\u2019s what happened in crypto today",
+        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
+        "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Thu, 17 Dec 2026 05:14:29 +0000",
+        "importance": 5,
+        "summary": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
+        "briefing": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a \u201cmuch more devastating attack\u201d on elliptic curve cryptography that it has yet to disclose publicly.",
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
+    },
+    {
         "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
         "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Thu, 17 Dec 2026 00:44:15 +0000",
         "importance": 5,
         "summary": "SEC staff says certain DeFi lending activities don\u2019t require registration",
         "briefing": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Robinhood joins crypto firms seeking US national bank charters",
@@ -15,16 +51,7 @@
         "importance": 5,
         "summary": "Robinhood joins crypto firms seeking US national bank charters",
         "briefing": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 16 Dec 2026 22:18:37 +0000",
-        "importance": 5,
-        "summary": "Here\u2019s what happened in crypto today",
-        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
@@ -33,7 +60,7 @@
         "importance": 5,
         "summary": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
         "briefing": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
@@ -42,34 +69,25 @@
         "importance": 5,
         "summary": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
         "briefing": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+        "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+        "time": "Thu, 17 Dec 2026 09:38:54 +0000",
+        "importance": 5,
+        "summary": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Major privacy coin debuts quantum defenses on its mainnet",
+        "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+        "time": "Thu, 17 Dec 2026 05:19:56 +0000",
+        "importance": 5,
+        "summary": "Major privacy coin debuts quantum defenses on its mainnet",
+        "briefing": "",
         "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-        "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 16 Dec 2026 20:20:56 +0000",
-        "importance": 5,
-        "summary": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-        "briefing": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-        "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 16 Dec 2026 18:54:11 +0000",
-        "importance": 5,
-        "summary": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-        "briefing": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini\u2019s shares have fallen nearly 90% this year.",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-        "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 16 Dec 2026 18:17:25 +0000",
-        "importance": 5,
-        "summary": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-        "briefing": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
@@ -78,7 +96,7 @@
         "importance": 5,
         "summary": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
@@ -87,7 +105,7 @@
         "importance": 5,
         "summary": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "For the first time in three years, bitcoin is falling harder than other coins",
@@ -96,7 +114,7 @@
         "importance": 5,
         "summary": "For the first time in three years, bitcoin is falling harder than other coins",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
@@ -105,7 +123,7 @@
         "importance": 5,
         "summary": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
@@ -114,7 +132,7 @@
         "importance": 5,
         "summary": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Crypto Long & Short: Pre-IPO perpetuals called Anthropic\u2019s open within 0.2%",
@@ -123,25 +141,7 @@
         "importance": 5,
         "summary": "Crypto Long & Short: Pre-IPO perpetuals called Anthropic\u2019s open within 0.2%",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin's obituaries are back, and that's a good thing",
-        "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-        "time": "Wed, 16 Dec 2026 14:00:00 +0000",
-        "importance": 5,
-        "summary": "Bitcoin's obituaries are back, and that's a good thing",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
-        "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-        "time": "Wed, 16 Dec 2026 13:13:29 +0000",
-        "importance": 5,
-        "summary": "Turkey makes first known arrests over promotion of crypto prediction markets",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
@@ -150,7 +150,7 @@
         "importance": 5,
         "summary": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
         "briefing": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
-        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
@@ -159,7 +159,7 @@
         "importance": 5,
         "summary": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
         "briefing": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
@@ -168,7 +168,7 @@
         "importance": 5,
         "summary": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
         "briefing": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -177,6 +177,6 @@
         "importance": 5,
         "summary": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
         "briefing": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
     }
 ]
