@@ -1,12 +1,48 @@
 [
     {
+        "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+        "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Fri, 18 Dec 2026 07:24:15 +0000",
+        "importance": 5,
+        "summary": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+        "briefing": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Fri, 18 Dec 2026 06:00:00 +0000",
+        "importance": 5,
+        "summary": "Here\u2019s what happened in crypto today",
+        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+        "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Fri, 18 Dec 2026 04:43:46 +0000",
+        "importance": 5,
+        "summary": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+        "briefing": "Crypto firms have warned that Ethereum developers\u2019 choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+        "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Fri, 18 Dec 2026 01:45:14 +0000",
+        "importance": 5,
+        "summary": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+        "briefing": "The launch adds to competition among crypto exchanges racing to become \u201ceverything exchanges\u201d in Australia and globally.",
+        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
+    },
+    {
         "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
         "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Fri, 18 Dec 2026 00:18:02 +0000",
         "importance": 5,
         "summary": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
         "briefing": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
@@ -15,16 +51,7 @@
         "importance": 5,
         "summary": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
         "briefing": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months.",
-        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Thu, 17 Dec 2026 21:59:21 +0000",
-        "importance": 5,
-        "summary": "Here\u2019s what happened in crypto today",
-        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
@@ -33,7 +60,7 @@
         "importance": 5,
         "summary": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
         "briefing": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
@@ -42,33 +69,15 @@
         "importance": 5,
         "summary": "Japan\u2019s megabanks near stablecoin trading approval: Report",
         "briefing": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-        "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Thu, 17 Dec 2026 20:05:06 +0000",
+        "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+        "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+        "time": "Fri, 18 Dec 2026 05:30:56 +0000",
         "importance": 5,
-        "summary": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-        "briefing": "S&amp;P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Russia, Brazil move to close gaps in crypto regulation",
-        "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Thu, 17 Dec 2026 18:45:33 +0000",
-        "importance": 5,
-        "summary": "Russia, Brazil move to close gaps in crypto regulation",
-        "briefing": "Russian lawmakers approved a stablecoin tax exemption, while Brazil\u2019s Senate passed a bill to shield customers\u2019 crypto assets from corporate creditors.",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-        "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Thu, 17 Dec 2026 17:35:38 +0000",
-        "importance": 5,
-        "summary": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-        "briefing": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+        "summary": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+        "briefing": "",
         "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
     },
     {
@@ -78,7 +87,7 @@
         "importance": 5,
         "summary": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
@@ -87,7 +96,7 @@
         "importance": 5,
         "summary": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Coinbase\u2019s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
@@ -96,7 +105,7 @@
         "importance": 5,
         "summary": "Coinbase\u2019s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
@@ -105,7 +114,7 @@
         "importance": 5,
         "summary": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
@@ -123,7 +132,7 @@
         "importance": 5,
         "summary": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bitcoin's scariest signal is here and it has a bullish history",
@@ -132,16 +141,7 @@
         "importance": 5,
         "summary": "Bitcoin's scariest signal is here and it has a bullish history",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-        "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-        "time": "Thu, 17 Dec 2026 11:06:15 +0000",
-        "importance": 5,
-        "summary": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
@@ -150,7 +150,7 @@
         "importance": 5,
         "summary": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
         "briefing": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company\u2019s support staff.",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
@@ -159,7 +159,7 @@
         "importance": 5,
         "summary": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
         "briefing": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
-        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
@@ -168,7 +168,7 @@
         "importance": 5,
         "summary": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
         "briefing": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -177,6 +177,6 @@
         "importance": 5,
         "summary": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
         "briefing": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
     }
 ]
