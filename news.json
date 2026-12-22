@@ -1,21 +1,66 @@
 [
     {
+        "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+        "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Tue, 22 Dec 2026 00:25:54 +0000",
+        "importance": 5,
+        "summary": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+        "briefing": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+        "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Mon, 21 Dec 2026 23:56:36 +0000",
+        "importance": 5,
+        "summary": "Bangladesh banks begin restoring online services after cyberattack fears",
+        "briefing": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+        "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Mon, 21 Dec 2026 23:08:15 +0000",
+        "importance": 5,
+        "summary": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+        "briefing": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Mon, 21 Dec 2026 22:20:25 +0000",
+        "importance": 5,
+        "summary": "Here\u2019s what happened in crypto today",
+        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "US Congress passes bill to ban prediction market bets on war, death",
+        "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Mon, 21 Dec 2026 21:40:33 +0000",
+        "importance": 5,
+        "summary": "US Congress passes bill to ban prediction market bets on war, death",
+        "briefing": "The bipartisan DEATH BETS Act heads to President Donald Trump\u2019s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
+    },
+    {
         "title": "AI models cast doubt on agentic payments gaining traction in 2027",
         "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Mon, 21 Dec 2026 21:00:29 +0000",
         "importance": 5,
         "summary": "AI models cast doubt on agentic payments gaining traction in 2027",
         "briefing": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+        "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
         "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Mon, 21 Dec 2026 20:38:35 +0000",
         "importance": 5,
-        "summary": "JPMorgan extends blockchain deposit services to Japanese lenders",
+        "summary": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
         "briefing": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
@@ -24,52 +69,7 @@
         "importance": 5,
         "summary": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
         "briefing": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-        "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Mon, 21 Dec 2026 18:26:41 +0000",
-        "importance": 5,
-        "summary": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-        "briefing": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH\u2019s price since June 2025.",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-        "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Mon, 21 Dec 2026 17:42:56 +0000",
-        "importance": 5,
-        "summary": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-        "briefing": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-        "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Mon, 21 Dec 2026 16:48:15 +0000",
-        "importance": 5,
-        "summary": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-        "briefing": "An estimated $4.97 million in digital assets was drained from TAC\u2019s bridge, months after the project pledged to strengthen its security measures.",
-        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Mon, 21 Dec 2026 14:08:40 +0000",
-        "importance": 5,
-        "summary": "Here\u2019s what happened in crypto today",
-        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Aptos community approves post-quantum signatures with 100% support",
-        "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Mon, 21 Dec 2026 13:51:00 +0000",
-        "importance": 5,
-        "summary": "Aptos community approves post-quantum signatures with 100% support",
-        "briefing": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
@@ -78,7 +78,7 @@
         "importance": 5,
         "summary": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
@@ -87,7 +87,7 @@
         "importance": 5,
         "summary": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
@@ -96,7 +96,7 @@
         "importance": 5,
         "summary": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
@@ -105,7 +105,7 @@
         "importance": 5,
         "summary": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
@@ -114,7 +114,7 @@
         "importance": 5,
         "summary": "Ethereum plans to suspend security penalty over quantum attack concerns",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Coinbase CEO says crypto\u2019s speculative token era is over. Industry leaders largely agree.",
@@ -123,7 +123,7 @@
         "importance": 5,
         "summary": "Coinbase CEO says crypto\u2019s speculative token era is over. Industry leaders largely agree.",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
@@ -132,7 +132,7 @@
         "importance": 5,
         "summary": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
@@ -141,42 +141,6 @@
         "importance": 5,
         "summary": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Top 10 Best-Performing Crypto Assets of 2026",
-        "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-        "time": "Mon, 21 Dec 2026 19:01:03 +0000",
-        "importance": 5,
-        "summary": "Top 10 Best-Performing Crypto Assets of 2026",
-        "briefing": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Decrypt\u2019s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can\u2019t Afford to Lose",
-        "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-        "time": "Mon, 21 Dec 2026 17:01:03 +0000",
-        "importance": 5,
-        "summary": "Decrypt\u2019s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can\u2019t Afford to Lose",
-        "briefing": "From powering the AI boom to rattling global markets with his resignation, Nvidia\u2019s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
-        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-        "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-        "time": "Mon, 21 Dec 2026 14:28:41 +0000",
-        "importance": 5,
-        "summary": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-        "briefing": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?",
-        "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-        "time": "Mon, 21 Dec 2026 13:35:36 +0000",
-        "importance": 5,
-        "summary": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?",
-        "briefing": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
     }
 ]
