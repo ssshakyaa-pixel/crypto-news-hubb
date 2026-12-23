@@ -1,75 +1,111 @@
 [
     {
+        "title": "How to survive a merry little crypto interrogation this Christmas",
+        "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 11:00:00 +0000",
+        "importance": 5,
+        "summary": "How to survive a merry little crypto interrogation this Christmas",
+        "briefing": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
+        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+        "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 10:44:56 +0000",
+        "importance": 5,
+        "summary": "French working group wants Paris to become a tokenized stock hub by 2030",
+        "briefing": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
+        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+        "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 09:38:14 +0000",
+        "importance": 5,
+        "summary": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+        "briefing": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+        "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 09:00:17 +0000",
+        "importance": 5,
+        "summary": "China takes another swing at Bitcoin mining, this time targets rig production",
+        "briefing": "China\u2019s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 05:57:22 +0000",
+        "importance": 5,
+        "summary": "Here\u2019s what happened in crypto today",
+        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Governments take services offline as AI hackers threaten Christmas",
+        "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 04:07:23 +0000",
+        "importance": 5,
+        "summary": "Governments take services offline as AI hackers threaten Christmas",
+        "briefing": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
+    },
+    {
         "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
         "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Wed, 23 Dec 2026 00:55:18 +0000",
         "importance": 5,
         "summary": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
         "briefing": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+        "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
         "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Tue, 22 Dec 2026 23:02:28 +0000",
         "importance": 5,
-        "summary": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-        "briefing": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
-        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
+        "summary": "Crypto exchange Paribu to cover losses after hot wallet theft",
+        "briefing": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 22 Dec 2026 22:41:22 +0000",
+        "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+        "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+        "time": "Wed, 23 Dec 2026 11:05:30 +0000",
         "importance": 5,
-        "summary": "Here\u2019s what happened in crypto today",
-        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+        "summary": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Gemini expands prediction market business as crypto trading slows",
-        "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 22 Dec 2026 20:29:20 +0000",
+        "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+        "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+        "time": "Wed, 23 Dec 2026 06:43:02 +0000",
         "importance": 5,
-        "summary": "Gemini expands prediction market business as crypto trading slows",
-        "briefing": "Gemini\u2019s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+        "summary": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
-        "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 22 Dec 2026 19:45:13 +0000",
+        "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+        "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+        "time": "Wed, 23 Dec 2026 06:02:31 +0000",
         "importance": 5,
-        "summary": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
-        "briefing": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
+        "summary": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-        "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 22 Dec 2026 19:22:24 +0000",
+        "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+        "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+        "time": "Wed, 23 Dec 2026 05:21:39 +0000",
         "importance": 5,
-        "summary": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-        "briefing": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-        "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 22 Dec 2026 19:09:44 +0000",
-        "importance": 5,
-        "summary": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-        "briefing": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-        "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 22 Dec 2026 17:15:35 +0000",
-        "importance": 5,
-        "summary": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-        "briefing": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+        "summary": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
@@ -78,7 +114,7 @@
         "importance": 5,
         "summary": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
@@ -87,7 +123,7 @@
         "importance": 5,
         "summary": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
@@ -96,7 +132,7 @@
         "importance": 5,
         "summary": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
@@ -105,43 +141,16 @@
         "importance": 5,
         "summary": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
-        "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
-        "time": "Tue, 22 Dec 2026 12:58:36 +0000",
+        "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+        "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+        "time": "Wed, 23 Dec 2026 10:43:50 +0000",
         "importance": 5,
-        "summary": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-        "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-        "time": "Tue, 22 Dec 2026 12:23:21 +0000",
-        "importance": 5,
-        "summary": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
-        "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
-        "time": "Tue, 22 Dec 2026 11:55:12 +0000",
-        "importance": 5,
-        "summary": "BitGo wins $100 million in lawsuit against Galaxy Digital",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-        "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-        "time": "Tue, 22 Dec 2026 09:32:09 +0000",
-        "importance": 5,
-        "summary": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
+        "summary": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+        "briefing": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -159,7 +168,7 @@
         "importance": 5,
         "summary": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
         "briefing": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
-        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
@@ -168,15 +177,6 @@
         "importance": 5,
         "summary": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
         "briefing": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-        "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-        "time": "Tue, 22 Dec 2026 15:18:13 +0000",
-        "importance": 5,
-        "summary": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-        "briefing": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
     }
 ]
