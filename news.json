@@ -1,12 +1,66 @@
 [
     {
+        "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
+        "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 18:08:28 +0000",
+        "importance": 5,
+        "summary": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
+        "briefing": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors\u2019 profits.",
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+        "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 17:40:18 +0000",
+        "importance": 5,
+        "summary": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+        "briefing": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+        "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 17:14:51 +0000",
+        "importance": 5,
+        "summary": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+        "briefing": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act\u2019s January implementation.",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+        "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 12:54:54 +0000",
+        "importance": 5,
+        "summary": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+        "briefing": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
+        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+        "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 12:30:44 +0000",
+        "importance": 5,
+        "summary": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+        "briefing": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+        "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 23 Dec 2026 11:46:08 +0000",
+        "importance": 5,
+        "summary": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+        "briefing": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange\u2019s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+    },
+    {
         "title": "How to survive a merry little crypto interrogation this Christmas",
         "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Wed, 23 Dec 2026 11:00:00 +0000",
         "importance": 5,
         "summary": "How to survive a merry little crypto interrogation this Christmas",
-        "briefing": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+        "briefing": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "French working group wants Paris to become a tokenized stock hub by 2030",
@@ -15,61 +69,25 @@
         "importance": 5,
         "summary": "French working group wants Paris to become a tokenized stock hub by 2030",
         "briefing": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
-        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-        "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 23 Dec 2026 09:38:14 +0000",
-        "importance": 5,
-        "summary": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-        "briefing": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-        "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 23 Dec 2026 09:00:17 +0000",
-        "importance": 5,
-        "summary": "China takes another swing at Bitcoin mining, this time targets rig production",
-        "briefing": "China\u2019s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 23 Dec 2026 05:57:22 +0000",
-        "importance": 5,
-        "summary": "Here\u2019s what happened in crypto today",
-        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Governments take services offline as AI hackers threaten Christmas",
-        "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 23 Dec 2026 04:07:23 +0000",
-        "importance": 5,
-        "summary": "Governments take services offline as AI hackers threaten Christmas",
-        "briefing": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
-        "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 23 Dec 2026 00:55:18 +0000",
-        "importance": 5,
-        "summary": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
-        "briefing": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
         "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-        "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 22 Dec 2026 23:02:28 +0000",
+        "title": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+        "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+        "time": "Wed, 23 Dec 2026 12:56:21 +0000",
         "importance": 5,
-        "summary": "Crypto exchange Paribu to cover losses after hot wallet theft",
-        "briefing": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+        "summary": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+        "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+        "time": "Wed, 23 Dec 2026 12:09:01 +0000",
+        "importance": 5,
+        "summary": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
@@ -78,7 +96,7 @@
         "importance": 5,
         "summary": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
@@ -87,7 +105,7 @@
         "importance": 5,
         "summary": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
@@ -96,7 +114,7 @@
         "importance": 5,
         "summary": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
@@ -105,7 +123,7 @@
         "importance": 5,
         "summary": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
@@ -114,7 +132,7 @@
         "importance": 5,
         "summary": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
@@ -123,60 +141,6 @@
         "importance": 5,
         "summary": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-        "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-        "time": "Tue, 22 Dec 2026 16:28:39 +0000",
-        "importance": 5,
-        "summary": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-        "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-        "time": "Tue, 22 Dec 2026 13:42:49 +0000",
-        "importance": 5,
-        "summary": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-        "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-        "time": "Wed, 23 Dec 2026 10:43:50 +0000",
-        "importance": 5,
-        "summary": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-        "briefing": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Five of the Best-Performing Crypto Stocks of 2026",
-        "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-        "time": "Tue, 22 Dec 2026 19:01:02 +0000",
-        "importance": 5,
-        "summary": "Five of the Best-Performing Crypto Stocks of 2026",
-        "briefing": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
-        "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-        "time": "Tue, 22 Dec 2026 17:01:03 +0000",
-        "importance": 5,
-        "summary": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
-        "briefing": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-        "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-        "time": "Tue, 22 Dec 2026 16:01:02 +0000",
-        "importance": 5,
-        "summary": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-        "briefing": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
     }
 ]
