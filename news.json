@@ -1,75 +1,129 @@
 [
     {
+        "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+        "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 13:48:57 +0000",
+        "importance": 5,
+        "summary": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+        "briefing": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash\u2019s Ironwood shielded pool with quantum-resistant alternatives.",
+        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
+    },
+    {
         "title": "Here\u2019s what happened in crypto today",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 30 Dec 2026 06:00:00 +0000",
+        "time": "Wed, 30 Dec 2026 13:20:30 +0000",
         "importance": 5,
         "summary": "Here\u2019s what happened in crypto today",
         "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-        "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 30 Dec 2026 03:58:16 +0000",
-        "importance": 5,
-        "summary": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-        "briefing": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
-        "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 30 Dec 2026 01:54:18 +0000",
-        "importance": 5,
-        "summary": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
-        "briefing": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "21Shares to shutter 9 US crypto ETFs in January",
-        "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 29 Dec 2026 23:02:40 +0000",
-        "importance": 5,
-        "summary": "21Shares to shutter 9 US crypto ETFs in January",
-        "briefing": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a \u201croutine review\u201d of the asset manager\u2019s US product lineup.",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-        "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 29 Dec 2026 22:12:43 +0000",
-        "importance": 5,
-        "summary": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-        "briefing": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
         "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Polygon\u2019s $1T stablecoin year follows shift toward payments",
-        "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 29 Dec 2026 22:09:54 +0000",
+        "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+        "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 13:07:52 +0000",
         "importance": 5,
-        "summary": "Polygon\u2019s $1T stablecoin year follows shift toward payments",
-        "briefing": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+        "summary": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+        "briefing": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-        "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 29 Dec 2026 21:59:45 +0000",
+        "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+        "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 13:03:00 +0000",
         "importance": 5,
-        "summary": "Solana lender Save to shut down after exploit, citing AI security risks",
-        "briefing": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
-        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
+        "summary": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+        "briefing": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-        "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Tue, 29 Dec 2026 21:25:13 +0000",
+        "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+        "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 11:44:23 +0000",
         "importance": 5,
-        "summary": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-        "briefing": "With customer withdrawals suspended since August, uncertainty over BitMart\u2019s remaining assets is growing ahead of a January court hearing.",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
+        "summary": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+        "briefing": "Coinbase director Conor Grogan analyzed Bitcoin\u2019s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+        "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 11:00:00 +0000",
+        "importance": 5,
+        "summary": "Three ways crypto could deepen its ties with Wall Street in 2027",
+        "briefing": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector\u2019s adoption in 2027.",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+        "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 10:25:56 +0000",
+        "importance": 5,
+        "summary": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+        "briefing": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+        "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 10:01:06 +0000",
+        "importance": 5,
+        "summary": "Bittensor stops producing blocks amid suspected crypto exploit",
+        "briefing": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+        "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+        "time": "Wed, 30 Dec 2026 15:11:40 +0000",
+        "importance": 5,
+        "summary": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+        "link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+        "time": "Wed, 30 Dec 2026 13:01:01 +0000",
+        "importance": 5,
+        "summary": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+        "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+        "time": "Wed, 30 Dec 2026 11:55:26 +0000",
+        "importance": 5,
+        "summary": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "South Korea blocks Naver\u2019s $11.3 billion takeover of crypto exchange Upbit\u2019s parent",
+        "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+        "time": "Wed, 30 Dec 2026 10:15:47 +0000",
+        "importance": 5,
+        "summary": "South Korea blocks Naver\u2019s $11.3 billion takeover of crypto exchange Upbit\u2019s parent",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Venice\u2019s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+        "link": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+        "time": "Wed, 30 Dec 2026 10:14:59 +0000",
+        "importance": 5,
+        "summary": "Venice\u2019s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+        "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
+        "time": "Wed, 30 Dec 2026 09:18:02 +0000",
+        "importance": 5,
+        "summary": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+        "briefing": "",
+        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
@@ -78,7 +132,7 @@
         "importance": 5,
         "summary": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
@@ -87,61 +141,16 @@
         "importance": 5,
         "summary": "Here's how bitcoin and XRP bear markets keep getting deeper",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
     },
     {
-        "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-        "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-        "time": "Wed, 30 Dec 2026 05:04:37 +0000",
+        "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+        "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+        "time": "Wed, 30 Dec 2026 11:01:03 +0000",
         "importance": 5,
-        "summary": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-        "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-        "time": "Wed, 30 Dec 2026 04:50:01 +0000",
-        "importance": 5,
-        "summary": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-        "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
-        "time": "Tue, 29 Dec 2026 19:11:41 +0000",
-        "importance": 5,
-        "summary": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-        "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-        "time": "Tue, 29 Dec 2026 15:36:05 +0000",
-        "importance": 5,
-        "summary": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-        "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
-        "time": "Tue, 29 Dec 2026 12:58:52 +0000",
-        "importance": 5,
-        "summary": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-        "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
-        "time": "Tue, 29 Dec 2026 11:15:28 +0000",
-        "importance": 5,
-        "summary": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-        "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+        "summary": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+        "briefing": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
@@ -150,7 +159,7 @@
         "importance": 5,
         "summary": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
         "briefing": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "FBI Investigates Hack That Stole Code From Google\u2019s Most Powerful AI Model",
@@ -159,7 +168,7 @@
         "importance": 5,
         "summary": "FBI Investigates Hack That Stole Code From Google\u2019s Most Powerful AI Model",
         "briefing": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
@@ -168,15 +177,6 @@
         "importance": 5,
         "summary": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
         "briefing": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-        "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-        "time": "Tue, 29 Dec 2026 19:16:03 +0000",
-        "importance": 5,
-        "summary": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-        "briefing": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state\u2014deepening the country's year-long push to build a national crypto reserve.",
-        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
     }
 ]
