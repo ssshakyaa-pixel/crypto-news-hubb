@@ -1,12 +1,48 @@
 [
     {
+        "title": "US agencies name cryptographic algorithms at risk from AI advances",
+        "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 23:26:58 +0000",
+        "importance": 5,
+        "summary": "US agencies name cryptographic algorithms at risk from AI advances",
+        "briefing": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum\u2019s planned move to quantum-resistant validator signatures.",
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 22:19:54 +0000",
+        "importance": 5,
+        "summary": "Here\u2019s what happened in crypto today",
+        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+        "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 22:11:27 +0000",
+        "importance": 5,
+        "summary": "Trump signs law banning war, death bets on US prediction markets: Report",
+        "briefing": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law\u2019s reach.",
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+        "title": "Fed officials float larger rate hikes as inflation progress stalls",
+        "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "time": "Wed, 30 Dec 2026 21:46:13 +0000",
+        "importance": 5,
+        "summary": "Fed officials float larger rate hikes as inflation progress stalls",
+        "briefing": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
+    },
+    {
         "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
         "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "time": "Wed, 30 Dec 2026 20:04:25 +0000",
         "importance": 5,
         "summary": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
         "briefing": "Zcash\u2019s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
-        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -15,7 +51,7 @@
         "importance": 5,
         "summary": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
         "briefing": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
-        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
@@ -24,7 +60,7 @@
         "importance": 5,
         "summary": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
         "briefing": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
-        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bittensor co-founder pledges to repay users after $39M hack",
@@ -33,43 +69,7 @@
         "importance": 5,
         "summary": "Bittensor co-founder pledges to repay users after $39M hack",
         "briefing": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
-        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-        "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 30 Dec 2026 16:21:32 +0000",
-        "importance": 5,
-        "summary": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-        "briefing": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 30 Dec 2026 15:59:01 +0000",
-        "importance": 5,
-        "summary": "Bitcoin price tests $49K as markets brace for Fed minutes",
-        "briefing": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
         "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-        "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 30 Dec 2026 13:48:57 +0000",
-        "importance": 5,
-        "summary": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-        "briefing": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash\u2019s Ironwood shielded pool with quantum-resistant alternatives.",
-        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80"
-    },
-    {
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "time": "Wed, 30 Dec 2026 13:20:30 +0000",
-        "importance": 5,
-        "summary": "Here\u2019s what happened in crypto today",
-        "briefing": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "image": "https://images.unsplash.com/photo-1621504450081-3f191f635677?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
@@ -78,7 +78,7 @@
         "importance": 5,
         "summary": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1621504450181-5d156658e94a?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
@@ -87,7 +87,7 @@
         "importance": 5,
         "summary": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "New York says new stablecoin regime meets GENIUS Act standards",
@@ -96,7 +96,7 @@
         "importance": 5,
         "summary": "New York says new stablecoin regime meets GENIUS Act standards",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1605792657660-596af9009e82?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
@@ -105,7 +105,7 @@
         "importance": 5,
         "summary": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
@@ -114,7 +114,7 @@
         "importance": 5,
         "summary": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1516245834210-c4c142787335?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
@@ -123,7 +123,7 @@
         "importance": 5,
         "summary": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
@@ -141,7 +141,7 @@
         "importance": 5,
         "summary": "South Korea blocks Naver\u2019s $11.3 billion takeover of crypto exchange Upbit\u2019s parent",
         "briefing": "",
-        "image": "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
@@ -159,7 +159,7 @@
         "importance": 5,
         "summary": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude",
         "briefing": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic\u2019s Claude having a hand in the proof.",
-        "image": "https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -168,7 +168,7 @@
         "importance": 5,
         "summary": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
         "briefing": "SpaceX reportedly cut off employees\u2019 access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=600&auto=format&fit=crop&q=80"
     },
     {
         "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
@@ -177,6 +177,6 @@
         "importance": 5,
         "summary": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
         "briefing": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
-        "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&auto=format&fit=crop&q=80"
+        "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80"
     }
 ]
